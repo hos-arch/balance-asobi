@@ -1,0 +1,11 @@
+{
+  "id": "balance-asobi",
+  "title": "バランス あそび",
+  "desc": "平均台の上で、かたむいた体をボタンでまっすぐにもどす。",
+  "url": "https://balance-asobi.vbw.workers.dev/",
+  "order": [10, 1],
+  "icon": "balance",
+  "thumb": "",
+  "group": "main",
+  "hidden": false
+}
