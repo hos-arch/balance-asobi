@@ -1,7 +1,7 @@
 {
   "id": "balance-asobi",
   "title": "バランス あそび",
-  "desc": "平均台の上で、かたむいた体をまっすぐにもどす。",
+  "desc": "平均台・ひも・坂・階段・トンネル・マット・跳びおりを、かたむきやボタンで。",
   "url": "https://balance-asobi.vbw.workers.dev/",
   "order": [
     2
